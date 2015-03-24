@@ -1,1 +1,1 @@
-Vocabularies deleted from LOV
+[Vocabularies deleted from LOV](https://github.com/pyvandenbussche/lov/wiki/Vocabularies-deleted-from-LOV)
