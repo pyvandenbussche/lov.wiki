@@ -1,1 +1,1 @@
-Welcome to the lov wiki!
+Vocabularies deleted from LOV
