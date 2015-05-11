@@ -24,4 +24,4 @@
 
 **2015-03-24	http://schemas.talis.com/2005/user/schema (user)** Offline like all vocabularies published by Talis.
 
-**2015-05-11	http://www.lingvoj.org/semio (semio)** Not used, experimental, will be be put offline with lingvoj.org.
+**2015-05-11	http://www.lingvoj.org/semio (semio)** Not used, experimental, will be put offline with lingvoj.org. On publisher request.
