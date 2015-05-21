@@ -25,3 +25,5 @@
 **2015-03-24	http://schemas.talis.com/2005/user/schema (user)** Offline like all vocabularies published by Talis.
 
 **2015-05-11	http://www.lingvoj.org/semio (semio)** Not used, experimental, will be put offline with lingvoj.org. On publisher request.
+
+**2015-05-21 http://lov.okfn.org/dataset/lov/vocabs/moat (moat) **offline for more than two years, and the domain is not maintained anymore. See answer of the author for record: https://twitter.com/apassant/status/601294286697664512
